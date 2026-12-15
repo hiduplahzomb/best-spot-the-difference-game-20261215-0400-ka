@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALMOST — Six Plates, Fifty-Four Differences</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b0e14; min-height: 100vh; }
+  body { display: grid; place-items: center; overflow: hidden; }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    background: #0d1017;
+    cursor: crosshair;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="ALMOST — a spot-the-difference atlas of six illustrated plates"></canvas>
+<script src="src/main.js"></script>
+</body>
+</html>
